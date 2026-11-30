@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 14:06 +07",
+  "generated_at": "2026-11-30 19:52 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -229,19 +229,19 @@
       "title": "Kiểm tra lỗi Shop (quét HCK)",
       "live": true,
       "numbers": {
-        "hck_posts_new_latest_run": 0,
-        "hck_posts_latest_run_date": "2026-11-27",
+        "hck_posts_new_latest_run": 13,
+        "hck_posts_latest_run_date": "2026-11-30",
         "hck_posts_latest_group_msg": 1339,
         "hck_videos_new_latest_run": 4,
         "hck_videos_latest_run_date": "2026-11-28",
         "hck_videos_latest_group_msg": 1244,
-        "hck_posts_baseline_urls": 216,
+        "hck_posts_baseline_urls": 229,
         "hck_videos_baseline_urls": 166,
         "pending": 0,
-        "done": 0,
+        "done": 13,
         "prog": null
       },
-      "note": "Latest completed runs: 0 posts verified for 2026-11-27 (group msg 1339) + 4 videos verified for 2026-11-28 (msg 1244). Counts are parsed from hck-scan-log.md + the baseline files.",
+      "note": "Latest completed runs: 13 posts verified for 2026-11-30 (group msg 1339) + 4 videos verified for 2026-11-28 (msg 1244). Counts are parsed from hck-scan-log.md + the baseline files.",
       "sources": [
         "hck-scan-log.md",
         "hck-videos-baseline.json",
@@ -249,10 +249,10 @@
       ],
       "tasks": [
         [
-          "HCK bài đăng ngày 2026-11-27: 0 bài mới đã xác minh",
+          "HCK bài đăng ngày 2026-11-30: 13 bài mới đã xác minh",
           0,
-          "2026-11-27",
-          "Đợt quét bài đăng HCK mới nhất ghi nhận <b>0 bài đăng đã xác minh (verified) cho ngày 2026-11-27</b>; kết quả đã báo vào nhóm Telegram (tin 1339).",
+          "2026-11-30",
+          "Đợt quét bài đăng HCK mới nhất ghi nhận <b>13 bài đăng đã xác minh (verified) cho ngày 2026-11-30</b>; kết quả đã báo vào nhóm Telegram (tin 1339).",
           0
         ],
         [
@@ -263,17 +263,17 @@
           0
         ],
         [
-          "Đã báo nhóm — tin 1339 (bài 2026-11-27) và 1244 (video 2026-11-28)",
+          "Đã báo nhóm — tin 1339 (bài 2026-11-30) và 1244 (video 2026-11-28)",
           1,
           "",
-          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1339</b> cho 0 bài đăng ngày 2026-11-27, <b>tin 1244</b> cho 4 video ngày 2026-11-28.",
+          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1339</b> cho 13 bài đăng ngày 2026-11-30, <b>tin 1244</b> cho 4 video ngày 2026-11-28.",
           0
         ],
         [
-          "Baseline HCK: 216 đường link bài + 166 đường link video",
+          "Baseline HCK: 229 đường link bài + 166 đường link video",
           0,
           "",
-          "Danh sách baseline để đối chiếu HCK gồm <b>216 đường link bài đăng</b> và <b>166 đường link video</b>.",
+          "Danh sách baseline để đối chiếu HCK gồm <b>229 đường link bài đăng</b> và <b>166 đường link video</b>.",
           0
         ]
       ]
@@ -519,9 +519,9 @@
     {
       "time": "19:00",
       "title": "Báo cáo quét HCK ngày 30/11",
-      "status": "doing",
-      "status_label": "Chưa quét hôm nay",
-      "detail": "Đợt quét mới nhất: 0 bài ngày 2026-11-27 (tin 1339) · video chạy lúc 20:41."
+      "status": "done",
+      "status_label": "Đã báo nhóm",
+      "detail": "13 bài mới, đã báo nhóm (tin 1339) · video chạy lúc 20:41"
     }
   ],
   "deadlines_date": "30/11"
