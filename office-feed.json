@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 20:53 +07",
+  "generated_at": "2026-12-02 00:06 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -34,24 +34,24 @@
       ],
       "tasks": [
         [
-          "01/12: đã lên lịch 33/33 khung",
+          "02/12: đã lên lịch 33/33 khung",
           1,
           "33/33",
-          "Ngày 01/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
+          "Ngày 02/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
           0
         ],
         [
-          "01/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
+          "02/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
           1,
           "0 HELD",
-          "Mức sẵn sàng ảnh của manifest 01/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
+          "Mức sẵn sàng ảnh của manifest 02/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
           0
         ],
         [
-          "02/12: None khung sẵn sàng, buổi bấm đang chờ anh",
+          "03/12: None khung sẵn sàng, buổi bấm đang chờ anh",
           0,
           "None/33",
-          "Ngày 02/12: None khung đủ sàn (None READY + 0 SHORT) nên buổi bấm còn <b>None khung</b>. Buổi bấm đang chờ anh duyệt.",
+          "Ngày 03/12: None khung đủ sàn (None READY + 0 SHORT) nên buổi bấm còn <b>None khung</b>. Buổi bấm đang chờ anh duyệt.",
           1
         ]
       ]
@@ -259,7 +259,7 @@
           "HCK video ngày 2026-12-01: 5 video mới đã xác minh",
           0,
           "2026-12-01",
-          "Đợt quét video HCK mới nhất ghi nhận <b>5 video đã xác minh (verified) cho ngày 2026-12-01</b>; kết quả đã báo vào nhóm Telegram (tin 1244). Đợt quét video ngày 01/12 chạy lúc 20:41.",
+          "Đợt quét video HCK mới nhất ghi nhận <b>5 video đã xác minh (verified) cho ngày 2026-12-01</b>; kết quả đã báo vào nhóm Telegram (tin 1244). Đợt quét video ngày 02/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -326,7 +326,7 @@
           "Web KS hiện có 2.065 sản phẩm",
           0,
           "Số thật",
-          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 01/12).",
+          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 02/12).",
           0
         ],
         [
@@ -453,7 +453,7 @@
           "Video HCK mới ngày 2026-12-01: 5 video",
           0,
           "2026-12-01",
-          "Đợt quét HCK ngày 2026-12-01 ghi nhận <b>5 video mới</b>; kết quả đã báo vào nhóm (tin 1244, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 01/12 chạy lúc 20:41.",
+          "Đợt quét HCK ngày 2026-12-01 ghi nhận <b>5 video mới</b>; kết quả đã báo vào nhóm (tin 1244, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 02/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -497,14 +497,14 @@
   "deadlines": [
     {
       "time": "06:00",
-      "title": "Lên lịch bài Page ngày 02/12",
+      "title": "Lên lịch bài Page ngày 03/12",
       "status": "doing",
       "status_label": "None/33 khung sẵn sàng",
       "detail": "None khung đủ sàn (None READY + 0 SHORT) nên buổi bấm còn None khung, đang chờ anh duyệt buổi bấm"
     },
     {
       "time": "12:00",
-      "title": "Lô SEO + sửa ảnh ngày 01/12",
+      "title": "Lô SEO + sửa ảnh ngày 02/12",
       "status": "doing",
       "status_label": "Chưa đủ lô hôm nay",
       "detail": "Lô SEO mới nhất: lot 37 ngày 2026-12-01 (3/20 trên 80) · sửa ảnh mới nhất 2026-11-25 (None/None)."
@@ -518,11 +518,11 @@
     },
     {
       "time": "19:00",
-      "title": "Báo cáo quét HCK ngày 01/12",
-      "status": "done",
-      "status_label": "Đã báo nhóm",
-      "detail": "14 bài mới, đã báo nhóm (tin 1339) · video chạy lúc 20:41"
+      "title": "Báo cáo quét HCK ngày 02/12",
+      "status": "doing",
+      "status_label": "Chưa quét hôm nay",
+      "detail": "Đợt quét mới nhất: 14 bài ngày 2026-12-01 (tin 1339) · video chạy lúc 20:41."
     }
   ],
-  "deadlines_date": "01/12"
+  "deadlines_date": "02/12"
 }
