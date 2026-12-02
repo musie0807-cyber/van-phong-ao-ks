@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 20:52 +07",
+  "generated_at": "2026-12-02 20:56 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -234,14 +234,14 @@
         "hck_posts_latest_group_msg": 1339,
         "hck_videos_new_latest_run": 4,
         "hck_videos_latest_run_date": "2026-12-02",
-        "hck_videos_latest_group_msg": 1244,
+        "hck_videos_latest_group_msg": 1504,
         "hck_posts_baseline_urls": 247,
         "hck_videos_baseline_urls": 176,
         "pending": 0,
         "done": 2,
         "prog": null
       },
-      "note": "Latest completed runs: 2 posts verified for 2026-12-02 (group msg 1339) + 4 videos verified for 2026-12-02 (msg 1244). Counts are parsed from hck-scan-log.md + the baseline files.",
+      "note": "Latest completed runs: 2 posts verified for 2026-12-02 (group msg 1339) + 4 videos verified for 2026-12-02 (msg 1504). Counts are parsed from hck-scan-log.md + the baseline files.",
       "sources": [
         "hck-scan-log.md",
         "hck-videos-baseline.json",
@@ -259,14 +259,14 @@
           "HCK video ngày 2026-12-02: 4 video mới đã xác minh",
           0,
           "2026-12-02",
-          "Đợt quét video HCK mới nhất ghi nhận <b>4 video đã xác minh (verified) cho ngày 2026-12-02</b>; kết quả đã báo vào nhóm Telegram (tin 1244). Đợt quét video ngày 02/12 chạy lúc 20:41.",
+          "Đợt quét video HCK mới nhất ghi nhận <b>4 video đã xác minh (verified) cho ngày 2026-12-02</b>; kết quả đã báo vào nhóm Telegram (tin 1504). Đợt quét video ngày 02/12 chạy lúc 20:41.",
           0
         ],
         [
-          "Đã báo nhóm — tin 1339 (bài 2026-12-02) và 1244 (video 2026-12-02)",
+          "Đã báo nhóm — tin 1339 (bài 2026-12-02) và 1504 (video 2026-12-02)",
           1,
           "",
-          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1339</b> cho 2 bài đăng ngày 2026-12-02, <b>tin 1244</b> cho 4 video ngày 2026-12-02.",
+          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1339</b> cho 2 bài đăng ngày 2026-12-02, <b>tin 1504</b> cho 4 video ngày 2026-12-02.",
           0
         ],
         [
@@ -453,7 +453,7 @@
           "Video HCK mới ngày 2026-12-02: 4 video",
           0,
           "2026-12-02",
-          "Đợt quét HCK ngày 2026-12-02 ghi nhận <b>4 video mới</b>; kết quả đã báo vào nhóm (tin 1244, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 02/12 chạy lúc 20:41.",
+          "Đợt quét HCK ngày 2026-12-02 ghi nhận <b>4 video mới</b>; kết quả đã báo vào nhóm (tin 1504, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 02/12 chạy lúc 20:41.",
           0
         ],
         [
