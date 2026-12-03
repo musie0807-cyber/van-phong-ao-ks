@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 22:09 +07",
+  "generated_at": "2026-12-03 22:15 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -48,10 +48,10 @@
           0
         ],
         [
-          "04/12: None khung sẵn sàng, buổi bấm đang chờ anh",
+          "04/12: 20 khung sẵn sàng, buổi bấm đang chờ anh",
           0,
-          "None/33",
-          "Ngày 04/12: None khung đủ sàn (None READY + 0 SHORT) nên buổi bấm còn <b>None khung</b>. Buổi bấm đang chờ anh duyệt.",
+          "20/33",
+          "Ngày 04/12: 20 khung đủ sàn (8 READY + 12 SHORT) nên buổi bấm còn <b>20 khung</b>. Buổi bấm đang chờ anh duyệt.",
           1
         ]
       ]
@@ -499,8 +499,8 @@
       "time": "06:00",
       "title": "Lên lịch bài Page ngày 04/12",
       "status": "doing",
-      "status_label": "None/33 khung sẵn sàng",
-      "detail": "None khung đủ sàn (None READY + 0 SHORT) nên buổi bấm còn None khung, đang chờ anh duyệt buổi bấm"
+      "status_label": "20/33 khung sẵn sàng",
+      "detail": "20 khung đủ sàn (8 READY + 12 SHORT) nên buổi bấm còn 20 khung, đang chờ anh duyệt buổi bấm"
     },
     {
       "time": "12:00",
