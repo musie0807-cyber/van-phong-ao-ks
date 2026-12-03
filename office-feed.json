@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 20:53 +07",
+  "generated_at": "2026-12-03 20:59 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -236,7 +236,7 @@
         "hck_videos_latest_run_date": "2026-12-03",
         "hck_videos_latest_group_msg": 1504,
         "hck_posts_baseline_urls": 250,
-        "hck_videos_baseline_urls": 176,
+        "hck_videos_baseline_urls": 180,
         "pending": 0,
         "done": 3,
         "prog": null
@@ -270,10 +270,10 @@
           0
         ],
         [
-          "Baseline HCK: 250 đường link bài + 176 đường link video",
+          "Baseline HCK: 250 đường link bài + 180 đường link video",
           0,
           "",
-          "Danh sách baseline để đối chiếu HCK gồm <b>250 đường link bài đăng</b> và <b>176 đường link video</b>.",
+          "Danh sách baseline để đối chiếu HCK gồm <b>250 đường link bài đăng</b> và <b>180 đường link video</b>.",
           0
         ]
       ]
