@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 20:53 +07",
+  "generated_at": "2026-12-05 20:54 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -234,14 +234,14 @@
         "hck_posts_latest_group_msg": 1525,
         "hck_videos_new_latest_run": 7,
         "hck_videos_latest_run_date": "2026-12-05",
-        "hck_videos_latest_group_msg": 1511,
+        "hck_videos_latest_group_msg": 1526,
         "hck_posts_baseline_urls": 264,
-        "hck_videos_baseline_urls": 191,
+        "hck_videos_baseline_urls": 198,
         "pending": 0,
         "done": 9,
         "prog": null
       },
-      "note": "Latest completed runs: 9 posts verified for 2026-12-05 (group msg 1525) + 7 videos verified for 2026-12-05 (msg 1511). Counts are parsed from hck-scan-log.md + the baseline files.",
+      "note": "Latest completed runs: 9 posts verified for 2026-12-05 (group msg 1525) + 7 videos verified for 2026-12-05 (msg 1526). Counts are parsed from hck-scan-log.md + the baseline files.",
       "sources": [
         "hck-scan-log.md",
         "hck-videos-baseline.json",
@@ -259,21 +259,21 @@
           "HCK video ngày 2026-12-05: 7 video mới đã xác minh",
           0,
           "2026-12-05",
-          "Đợt quét video HCK mới nhất ghi nhận <b>7 video đã xác minh (verified) cho ngày 2026-12-05</b>; kết quả đã báo vào nhóm Telegram (tin 1511). Đợt quét video ngày 05/12 chạy lúc 20:41.",
+          "Đợt quét video HCK mới nhất ghi nhận <b>7 video đã xác minh (verified) cho ngày 2026-12-05</b>; kết quả đã báo vào nhóm Telegram (tin 1526). Đợt quét video ngày 05/12 chạy lúc 20:41.",
           0
         ],
         [
-          "Đã báo nhóm — tin 1525 (bài 2026-12-05) và 1511 (video 2026-12-05)",
+          "Đã báo nhóm — tin 1525 (bài 2026-12-05) và 1526 (video 2026-12-05)",
           1,
           "",
-          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1525</b> cho 9 bài đăng ngày 2026-12-05, <b>tin 1511</b> cho 7 video ngày 2026-12-05.",
+          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1525</b> cho 9 bài đăng ngày 2026-12-05, <b>tin 1526</b> cho 7 video ngày 2026-12-05.",
           0
         ],
         [
-          "Baseline HCK: 264 đường link bài + 191 đường link video",
+          "Baseline HCK: 264 đường link bài + 198 đường link video",
           0,
           "",
-          "Danh sách baseline để đối chiếu HCK gồm <b>264 đường link bài đăng</b> và <b>191 đường link video</b>.",
+          "Danh sách baseline để đối chiếu HCK gồm <b>264 đường link bài đăng</b> và <b>198 đường link video</b>.",
           0
         ]
       ]
@@ -453,7 +453,7 @@
           "Video HCK mới ngày 2026-12-05: 7 video",
           0,
           "2026-12-05",
-          "Đợt quét HCK ngày 2026-12-05 ghi nhận <b>7 video mới</b>; kết quả đã báo vào nhóm (tin 1511, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 05/12 chạy lúc 20:41.",
+          "Đợt quét HCK ngày 2026-12-05 ghi nhận <b>7 video mới</b>; kết quả đã báo vào nhóm (tin 1526, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 05/12 chạy lúc 20:41.",
           0
         ],
         [
