@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 16:41 +07",
+  "generated_at": "2026-12-05 19:53 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -229,8 +229,8 @@
       "title": "Kiểm tra lỗi Shop (quét HCK)",
       "live": true,
       "numbers": {
-        "hck_posts_new_latest_run": 4,
-        "hck_posts_latest_run_date": "2026-12-04",
+        "hck_posts_new_latest_run": 9,
+        "hck_posts_latest_run_date": "2026-12-05",
         "hck_posts_latest_group_msg": 1510,
         "hck_videos_new_latest_run": 11,
         "hck_videos_latest_run_date": "2026-12-04",
@@ -238,10 +238,10 @@
         "hck_posts_baseline_urls": 254,
         "hck_videos_baseline_urls": 191,
         "pending": 0,
-        "done": 4,
+        "done": 9,
         "prog": null
       },
-      "note": "Latest completed runs: 4 posts verified for 2026-12-04 (group msg 1510) + 11 videos verified for 2026-12-04 (msg 1511). Counts are parsed from hck-scan-log.md + the baseline files.",
+      "note": "Latest completed runs: 9 posts verified for 2026-12-05 (group msg 1510) + 11 videos verified for 2026-12-04 (msg 1511). Counts are parsed from hck-scan-log.md + the baseline files.",
       "sources": [
         "hck-scan-log.md",
         "hck-videos-baseline.json",
@@ -249,10 +249,10 @@
       ],
       "tasks": [
         [
-          "HCK bài đăng ngày 2026-12-04: 4 bài mới đã xác minh",
+          "HCK bài đăng ngày 2026-12-05: 9 bài mới đã xác minh",
           0,
-          "2026-12-04",
-          "Đợt quét bài đăng HCK mới nhất ghi nhận <b>4 bài đăng đã xác minh (verified) cho ngày 2026-12-04</b>; kết quả đã báo vào nhóm Telegram (tin 1510).",
+          "2026-12-05",
+          "Đợt quét bài đăng HCK mới nhất ghi nhận <b>9 bài đăng đã xác minh (verified) cho ngày 2026-12-05</b>; kết quả đã báo vào nhóm Telegram (tin 1510).",
           0
         ],
         [
@@ -263,10 +263,10 @@
           0
         ],
         [
-          "Đã báo nhóm — tin 1510 (bài 2026-12-04) và 1511 (video 2026-12-04)",
+          "Đã báo nhóm — tin 1510 (bài 2026-12-05) và 1511 (video 2026-12-04)",
           1,
           "",
-          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1510</b> cho 4 bài đăng ngày 2026-12-04, <b>tin 1511</b> cho 11 video ngày 2026-12-04.",
+          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1510</b> cho 9 bài đăng ngày 2026-12-05, <b>tin 1511</b> cho 11 video ngày 2026-12-04.",
           0
         ],
         [
@@ -519,9 +519,9 @@
     {
       "time": "19:00",
       "title": "Báo cáo quét HCK ngày 05/12",
-      "status": "doing",
-      "status_label": "Chưa quét hôm nay",
-      "detail": "Đợt quét mới nhất: 4 bài ngày 2026-12-04 (tin 1510) · video chạy lúc 20:41."
+      "status": "done",
+      "status_label": "Đã báo nhóm",
+      "detail": "9 bài mới, đã báo nhóm (tin 1510) · video chạy lúc 20:41"
     }
   ],
   "deadlines_date": "05/12"
