@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 19:52 +07",
+  "generated_at": "2026-12-08 20:52 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -54,16 +54,16 @@
       "live": true,
       "numbers": {
         "seen_posts": 297,
-        "shared_posts": 733,
+        "shared_posts": 736,
         "seen_not_shared_snapshot": 122,
-        "shared_not_in_seen_snapshot": 558,
+        "shared_not_in_seen_snapshot": 561,
         "published_but_unshared": 1,
         "published_but_unshared_ids": [
           "1288281056850201"
         ],
         "pending": 1,
-        "done": 733,
-        "prog": 247
+        "done": 736,
+        "prog": 248
       },
       "note": "Seen/sharing ledgers are snapshots at different times (seen file 20261108, shared ledger live), so the 122 seen-not-shared IDs need a live re-check before sharing; titles were not resolvable from the raw CLI dump. Scope: published from 2026-11-02 onward. Published-but-unshared right now: 1 (1288281056850201 @ 2026-11-09 12:30 +07) — share each once, never twice. ",
       "pending_ids": [
@@ -196,10 +196,10 @@
       ],
       "tasks": [
         [
-          "Đã thấy 297 bài, đã chia sẻ 733 bài (phạm vi từ 02/11)",
+          "Đã thấy 297 bài, đã chia sẻ 736 bài (phạm vi từ 02/11)",
           0,
-          "733/297",
-          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>733 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
+          "736/297",
+          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>736 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
           0
         ],
         [
@@ -210,10 +210,10 @@
           1
         ],
         [
-          "558 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
+          "561 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
           0,
           "Ngoài danh sách",
-          "Có <b>558 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
+          "Có <b>561 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
           0
         ]
       ]
@@ -225,16 +225,16 @@
         "hck_posts_new_latest_run": 9,
         "hck_posts_latest_run_date": "2026-12-05",
         "hck_posts_latest_group_msg": 1553,
-        "hck_videos_new_latest_run": 9,
-        "hck_videos_latest_run_date": "2026-12-06",
-        "hck_videos_latest_group_msg": 1532,
+        "hck_videos_new_latest_run": 5,
+        "hck_videos_latest_run_date": "2026-12-08",
+        "hck_videos_latest_group_msg": 1554,
         "hck_posts_baseline_urls": 300,
-        "hck_videos_baseline_urls": 213,
+        "hck_videos_baseline_urls": 218,
         "pending": 0,
         "done": 9,
         "prog": null
       },
-      "note": "Latest completed runs: 9 posts verified for 2026-12-05 (group msg 1553) + 9 videos verified for 2026-12-06 (msg 1532). Counts are parsed from hck-scan-log.md + the baseline files.",
+      "note": "Latest completed runs: 9 posts verified for 2026-12-05 (group msg 1553) + 5 videos verified for 2026-12-08 (msg 1554). Counts are parsed from hck-scan-log.md + the baseline files.",
       "sources": [
         "hck-scan-log.md",
         "hck-videos-baseline.json",
@@ -249,24 +249,24 @@
           0
         ],
         [
-          "HCK video ngày 2026-12-06: 9 video mới đã xác minh",
+          "HCK video ngày 2026-12-08: 5 video mới đã xác minh",
           0,
-          "2026-12-06",
-          "Đợt quét video HCK mới nhất ghi nhận <b>9 video đã xác minh (verified) cho ngày 2026-12-06</b>; kết quả đã báo vào nhóm Telegram (tin 1532). Đợt quét video ngày 08/12 chạy lúc 20:41.",
+          "2026-12-08",
+          "Đợt quét video HCK mới nhất ghi nhận <b>5 video đã xác minh (verified) cho ngày 2026-12-08</b>; kết quả đã báo vào nhóm Telegram (tin 1554). Đợt quét video ngày 08/12 chạy lúc 20:41.",
           0
         ],
         [
-          "Đã báo nhóm — tin 1553 (bài 2026-12-05) và 1532 (video 2026-12-06)",
+          "Đã báo nhóm — tin 1553 (bài 2026-12-05) và 1554 (video 2026-12-08)",
           1,
           "",
-          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1553</b> cho 9 bài đăng ngày 2026-12-05, <b>tin 1532</b> cho 9 video ngày 2026-12-06.",
+          "Kết quả quét đã báo vào nhóm Telegram: <b>tin 1553</b> cho 9 bài đăng ngày 2026-12-05, <b>tin 1554</b> cho 5 video ngày 2026-12-08.",
           0
         ],
         [
-          "Baseline HCK: 300 đường link bài + 213 đường link video",
+          "Baseline HCK: 300 đường link bài + 218 đường link video",
           0,
           "",
-          "Danh sách baseline để đối chiếu HCK gồm <b>300 đường link bài đăng</b> và <b>213 đường link video</b>.",
+          "Danh sách baseline để đối chiếu HCK gồm <b>300 đường link bài đăng</b> và <b>218 đường link video</b>.",
           0
         ]
       ]
@@ -436,17 +436,17 @@
       "live": false,
       "numbers": {
         "pending": 0,
-        "done": 9,
+        "done": 5,
         "prog": null
       },
       "note": "KS TikTok @ksgiadungnhapkhau, 572 followers (verified 2026-10-31). No Reels pipeline file exists yet; Reels prep is manual/continuous. HCK videos latest: 12 new verified 2026-11-07 (group msg 850); today's video run is due 20:41 (see Kiểm tra lỗi Shop).",
       "sources": [],
       "tasks": [
         [
-          "Video HCK mới ngày 2026-12-06: 9 video",
+          "Video HCK mới ngày 2026-12-08: 5 video",
           0,
-          "2026-12-06",
-          "Đợt quét HCK ngày 2026-12-06 ghi nhận <b>9 video mới</b>; kết quả đã báo vào nhóm (tin 1532, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 08/12 chạy lúc 20:41.",
+          "2026-12-08",
+          "Đợt quét HCK ngày 2026-12-08 ghi nhận <b>5 video mới</b>; kết quả đã báo vào nhóm (tin 1554, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 08/12 chạy lúc 20:41.",
           0
         ],
         [
