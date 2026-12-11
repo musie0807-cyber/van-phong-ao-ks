@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 19:52 +07",
+  "generated_at": "2026-12-12 00:06 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -34,17 +34,24 @@
       ],
       "tasks": [
         [
-          "11/12: đã lên lịch 33/33 khung",
+          "12/12: đã lên lịch 33/33 khung",
           1,
           "33/33",
-          "Ngày 11/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
+          "Ngày 12/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
           0
         ],
         [
-          "11/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
+          "12/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
           1,
           "0 HELD",
-          "Mức sẵn sàng ảnh của manifest 11/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
+          "Mức sẵn sàng ảnh của manifest 12/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
+          0
+        ],
+        [
+          "Cả 33 bài 12/12 chỉ inbox — 0 bài đủ điều kiện ghi giá",
+          1,
+          "",
+          "Toàn bộ <b>33 bài</b> ngày 12/12 là <b>inbox-only</b>: <b>0 bài đủ điều kiện ghi giá</b> nên không ghi giá trong nội dung; khách quan tâm nhắn inbox để được báo giá.",
           0
         ]
       ]
@@ -252,7 +259,7 @@
           "HCK video ngày 2026-12-10: 6 video mới đã xác minh",
           0,
           "2026-12-10",
-          "Đợt quét video HCK mới nhất ghi nhận <b>6 video đã xác minh (verified) cho ngày 2026-12-10</b>; kết quả đã báo vào nhóm Telegram (tin 1554). Đợt quét video ngày 11/12 chạy lúc 20:41.",
+          "Đợt quét video HCK mới nhất ghi nhận <b>6 video đã xác minh (verified) cho ngày 2026-12-10</b>; kết quả đã báo vào nhóm Telegram (tin 1554). Đợt quét video ngày 12/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -319,7 +326,7 @@
           "Web KS hiện có 2.065 sản phẩm",
           0,
           "Số thật",
-          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 11/12).",
+          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 12/12).",
           0
         ],
         [
@@ -446,7 +453,7 @@
           "Video HCK mới ngày 2026-12-10: 6 video",
           0,
           "2026-12-10",
-          "Đợt quét HCK ngày 2026-12-10 ghi nhận <b>6 video mới</b>; kết quả đã báo vào nhóm (tin 1554, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 11/12 chạy lúc 20:41.",
+          "Đợt quét HCK ngày 2026-12-10 ghi nhận <b>6 video mới</b>; kết quả đã báo vào nhóm (tin 1554, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 12/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -490,17 +497,17 @@
   "deadlines": [
     {
       "time": "06:00",
-      "title": "Lên lịch bài Page ngày 12/12",
+      "title": "Lên lịch bài Page ngày 13/12",
       "status": "doing",
       "status_label": "Chưa có manifest",
-      "detail": "Chưa có manifest chuẩn bị cho ngày 12/12."
+      "detail": "Chưa có manifest chuẩn bị cho ngày 13/12."
     },
     {
       "time": "12:00",
-      "title": "Lô SEO + sửa ảnh ngày 11/12",
-      "status": "done",
-      "status_label": "Đã báo nhóm",
-      "detail": "SEO lot 47: 3/20 trên 80 · sửa ảnh None/None, đã báo nhóm"
+      "title": "Lô SEO + sửa ảnh ngày 12/12",
+      "status": "doing",
+      "status_label": "Chưa đủ lô hôm nay",
+      "detail": "Lô SEO mới nhất: lot 47 ngày 2026-12-11 (3/20 trên 80) · sửa ảnh mới nhất 2026-12-11 (None/None)."
     },
     {
       "time": "17:00",
@@ -511,11 +518,11 @@
     },
     {
       "time": "19:00",
-      "title": "Báo cáo quét HCK ngày 11/12",
+      "title": "Báo cáo quét HCK ngày 12/12",
       "status": "doing",
       "status_label": "Chưa quét hôm nay",
       "detail": "Đợt quét mới nhất: 9 bài ngày 2026-12-05 (tin 1553) · video chạy lúc 20:41."
     }
   ],
-  "deadlines_date": "11/12"
+  "deadlines_date": "12/12"
 }
