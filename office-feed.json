@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 14:53 +07",
+  "generated_at": "2026-12-12 15:36 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -46,13 +46,6 @@
           "0 HELD",
           "Mức sẵn sàng ảnh của manifest 12/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
           0
-        ],
-        [
-          "Cả 33 bài 12/12 chỉ inbox — 0 bài đủ điều kiện ghi giá",
-          1,
-          "",
-          "Toàn bộ <b>33 bài</b> ngày 12/12 là <b>inbox-only</b>: <b>0 bài đủ điều kiện ghi giá</b> nên không ghi giá trong nội dung; khách quan tâm nhắn inbox để được báo giá.",
-          0
         ]
       ]
     },
@@ -61,16 +54,16 @@
       "live": true,
       "numbers": {
         "seen_posts": 297,
-        "shared_posts": 824,
+        "shared_posts": 829,
         "seen_not_shared_snapshot": 122,
-        "shared_not_in_seen_snapshot": 649,
+        "shared_not_in_seen_snapshot": 654,
         "published_but_unshared": 1,
         "published_but_unshared_ids": [
           "1288281056850201"
         ],
         "pending": 1,
-        "done": 824,
-        "prog": 277
+        "done": 829,
+        "prog": 279
       },
       "note": "Seen/sharing ledgers are snapshots at different times (seen file 20261108, shared ledger live), so the 122 seen-not-shared IDs need a live re-check before sharing; titles were not resolvable from the raw CLI dump. Scope: published from 2026-11-02 onward. Published-but-unshared right now: 1 (1288281056850201 @ 2026-11-09 12:30 +07) — share each once, never twice. ",
       "pending_ids": [
@@ -203,10 +196,10 @@
       ],
       "tasks": [
         [
-          "Đã thấy 297 bài, đã chia sẻ 824 bài (phạm vi từ 02/11)",
+          "Đã thấy 297 bài, đã chia sẻ 829 bài (phạm vi từ 02/11)",
           0,
-          "824/297",
-          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>824 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
+          "829/297",
+          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>829 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
           0
         ],
         [
@@ -217,10 +210,10 @@
           1
         ],
         [
-          "649 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
+          "654 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
           0,
           "Ngoài danh sách",
-          "Có <b>649 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
+          "Có <b>654 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
           0
         ]
       ]
