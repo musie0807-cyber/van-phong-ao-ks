@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 14:02 +07",
+  "generated_at": "2026-12-13 14:36 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -45,13 +45,6 @@
           1,
           "0 HELD",
           "Mức sẵn sàng ảnh của manifest 13/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
-          0
-        ],
-        [
-          "Cả 33 bài 13/12 chỉ inbox — 0 bài đủ điều kiện ghi giá",
-          1,
-          "",
-          "Toàn bộ <b>33 bài</b> ngày 13/12 là <b>inbox-only</b>: <b>0 bài đủ điều kiện ghi giá</b> nên không ghi giá trong nội dung; khách quan tâm nhắn inbox để được báo giá.",
           0
         ]
       ]
