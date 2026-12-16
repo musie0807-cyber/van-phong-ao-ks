@@ -188,6 +188,14 @@
   .num-flash{animation:numFlash 1.6s ease-out}
   @media (prefers-reduced-motion: reduce){ .num-flash{animation:none} }
   footer{max-width:1440px;margin:0 auto;padding:0 16px 20px;font-size:11.5px;color:var(--muted);line-height:1.6}
+
+  /* 2026-12-16 Flexoki palette (MIT, kepano/flexoki — attribution: stephango.com/flexoki)
+     + dot-pattern background in the spirit of Pattern Craft (MIT). CSS only, no scripts. */
+  :root{--bg:#F2F0E5;--panel:#FFFCF0;--panel2:#F2F0E5;--ink:#1C1B1A;--muted:#6F6E69;--line:#E6E4D9;--teal:#24837B;--teal-dark:#1C6C66;--teal-bg:#DDF1E4;--amber:#AD8301;--amber-bg:#FAEEC6;--red:#AF3029;--red-bg:#FFE1D5;--green:#66800B;--green-bg:#EDEECF}
+  body{background-image:radial-gradient(rgba(87,86,83,.14) 1px,transparent 1.4px);background-size:22px 22px}
+  @media (prefers-color-scheme:dark){:root{--bg:#100F0F;--panel:#1C1B1A;--panel2:#282726;--ink:#FFFCF0;--muted:#B7B5AC;--line:#343331;--teal-bg:#101F1D;--amber-bg:#241E08;--red-bg:#261312;--green-bg:#1A1E0C}
+  body{background-image:radial-gradient(rgba(255,252,240,.10) 1px,transparent 1.4px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
