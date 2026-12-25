@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 23:15 +07",
+  "generated_at": "2026-12-26 00:15 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -34,24 +34,24 @@
       ],
       "tasks": [
         [
-          "25/12: đã lên lịch 33/33 khung",
+          "26/12: đã lên lịch 33/33 khung",
           1,
           "33/33",
-          "Ngày 25/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
+          "Ngày 26/12 có <b>33 khung đăng từ 07:00 đến 23:00</b>. Đã lên lịch <b>đủ 33 khung</b>; các bài đăng dần trong ngày và được chia sẻ sang trang cá nhân.",
           0
         ],
         [
-          "25/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
+          "26/12 — sẵn sàng ảnh: READY 17 · SHORT 16 · HELD 0",
           1,
           "0 HELD",
-          "Mức sẵn sàng ảnh của manifest 25/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
+          "Mức sẵn sàng ảnh của manifest 26/12: <b>17 khung READY</b> + <b>16 khung SHORT</b>, và <b>0 khung HELD</b> — không còn khung nào bị giữ vì ảnh.",
           0
         ],
         [
-          "Cả 33 bài 25/12 chỉ inbox — 0 bài đủ điều kiện ghi giá",
+          "Cả 33 bài 26/12 chỉ inbox — 0 bài đủ điều kiện ghi giá",
           1,
           "",
-          "Toàn bộ <b>33 bài</b> ngày 25/12 là <b>inbox-only</b>: <b>0 bài đủ điều kiện ghi giá</b> nên không ghi giá trong nội dung; khách quan tâm nhắn inbox để được báo giá.",
+          "Toàn bộ <b>33 bài</b> ngày 26/12 là <b>inbox-only</b>: <b>0 bài đủ điều kiện ghi giá</b> nên không ghi giá trong nội dung; khách quan tâm nhắn inbox để được báo giá.",
           0
         ]
       ]
@@ -61,15 +61,15 @@
       "live": true,
       "numbers": {
         "seen_posts": 297,
-        "shared_posts": 1258,
+        "shared_posts": 1260,
         "seen_not_shared_snapshot": 122,
-        "shared_not_in_seen_snapshot": 1083,
+        "shared_not_in_seen_snapshot": 1085,
         "published_but_unshared": 1,
         "published_but_unshared_ids": [
           "1288281056850201"
         ],
         "pending": 1,
-        "done": 1258,
+        "done": 1260,
         "prog": 424
       },
       "note": "Seen/sharing ledgers are snapshots at different times (seen file 20261108, shared ledger live), so the 122 seen-not-shared IDs need a live re-check before sharing; titles were not resolvable from the raw CLI dump. Scope: published from 2026-11-02 onward. Published-but-unshared right now: 1 (1288281056850201 @ 2026-11-09 12:30 +07) — share each once, never twice. ",
@@ -203,10 +203,10 @@
       ],
       "tasks": [
         [
-          "Đã thấy 297 bài, đã chia sẻ 1258 bài (phạm vi từ 02/11)",
+          "Đã thấy 297 bài, đã chia sẻ 1260 bài (phạm vi từ 02/11)",
           0,
-          "1258/297",
-          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>1258 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
+          "1260/297",
+          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>1260 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
           0
         ],
         [
@@ -217,10 +217,10 @@
           1
         ],
         [
-          "1083 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
+          "1085 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
           0,
           "Ngoài danh sách",
-          "Có <b>1083 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
+          "Có <b>1085 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
           0
         ]
       ]
@@ -259,7 +259,7 @@
           "HCK video ngày 2026-12-14: 9 video mới đã xác minh",
           0,
           "2026-12-14",
-          "Đợt quét video HCK mới nhất ghi nhận <b>9 video đã xác minh (verified) cho ngày 2026-12-14</b>; kết quả đã báo vào nhóm Telegram (tin 1554). Đợt quét video ngày 25/12 chạy lúc 20:41.",
+          "Đợt quét video HCK mới nhất ghi nhận <b>9 video đã xác minh (verified) cho ngày 2026-12-14</b>; kết quả đã báo vào nhóm Telegram (tin 1554). Đợt quét video ngày 26/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -326,7 +326,7 @@
           "Web KS hiện có 2.065 sản phẩm",
           0,
           "Số thật",
-          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 25/12).",
+          "Website <b>ksgiadungnhapkhau.com</b> hiện có <b>2.065 sản phẩm</b> (số chụp ngày 26/12).",
           0
         ],
         [
@@ -453,7 +453,7 @@
           "Video HCK mới ngày 2026-12-14: 9 video",
           0,
           "2026-12-14",
-          "Đợt quét HCK ngày 2026-12-14 ghi nhận <b>9 video mới</b>; kết quả đã báo vào nhóm (tin 1554, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 25/12 chạy lúc 20:41.",
+          "Đợt quét HCK ngày 2026-12-14 ghi nhận <b>9 video mới</b>; kết quả đã báo vào nhóm (tin 1554, phòng Kiểm tra lỗi Shop). Đợt quét video ngày 26/12 chạy lúc 20:41.",
           0
         ],
         [
@@ -497,14 +497,14 @@
   "deadlines": [
     {
       "time": "06:00",
-      "title": "Lên lịch bài Page ngày 26/12",
+      "title": "Lên lịch bài Page ngày 27/12",
       "status": "doing",
       "status_label": "Chưa có manifest",
-      "detail": "Chưa có manifest chuẩn bị cho ngày 26/12."
+      "detail": "Chưa có manifest chuẩn bị cho ngày 27/12."
     },
     {
       "time": "12:00",
-      "title": "Lô SEO + sửa ảnh ngày 25/12",
+      "title": "Lô SEO + sửa ảnh ngày 26/12",
       "status": "doing",
       "status_label": "Chưa đủ lô hôm nay",
       "detail": "Lô SEO mới nhất: lot 60 ngày 2026-12-24 (0/20 trên 80) · sửa ảnh mới nhất 2026-12-25 (None/None)."
@@ -518,11 +518,11 @@
     },
     {
       "time": "19:00",
-      "title": "Báo cáo quét HCK ngày 25/12",
+      "title": "Báo cáo quét HCK ngày 26/12",
       "status": "doing",
       "status_label": "Chưa quét hôm nay",
       "detail": "Đợt quét mới nhất: 9 bài ngày 2026-12-05 (tin 1553) · video chạy lúc 20:41."
     }
   ],
-  "deadlines_date": "25/12"
+  "deadlines_date": "26/12"
 }
