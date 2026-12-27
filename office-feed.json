@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 19:15 +07",
+  "generated_at": "2026-12-27 19:43 +07",
   "generator": "build-office-feed.py (SYSTEM V1)",
   "rooms": {
     "fanpage": {
@@ -61,16 +61,16 @@
       "live": true,
       "numbers": {
         "seen_posts": 297,
-        "shared_posts": 1323,
+        "shared_posts": 1324,
         "seen_not_shared_snapshot": 122,
-        "shared_not_in_seen_snapshot": 1148,
+        "shared_not_in_seen_snapshot": 1149,
         "published_but_unshared": 1,
         "published_but_unshared_ids": [
           "1288281056850201"
         ],
         "pending": 1,
-        "done": 1323,
-        "prog": 445
+        "done": 1324,
+        "prog": 446
       },
       "note": "Seen/sharing ledgers are snapshots at different times (seen file 20261108, shared ledger live), so the 122 seen-not-shared IDs need a live re-check before sharing; titles were not resolvable from the raw CLI dump. Scope: published from 2026-11-02 onward. Published-but-unshared right now: 1 (1288281056850201 @ 2026-11-09 12:30 +07) — share each once, never twice. ",
       "pending_ids": [
@@ -203,10 +203,10 @@
       ],
       "tasks": [
         [
-          "Đã thấy 297 bài, đã chia sẻ 1323 bài (phạm vi từ 02/11)",
+          "Đã thấy 297 bài, đã chia sẻ 1324 bài (phạm vi từ 02/11)",
           0,
-          "1323/297",
-          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>1323 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
+          "1324/297",
+          "Phạm vi <b>bài đăng từ 02/11 trở đi</b>: đã thấy <b>297 bài</b> trên Page và đã chia sẻ <b>1324 bài</b> sang tài khoản cá nhân KS Gia Dụng Đức.",
           0
         ],
         [
@@ -217,10 +217,10 @@
           1
         ],
         [
-          "1148 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
+          "1149 bài đã chia sẻ nhưng không nằm trong danh sách đã thấy",
           0,
           "Ngoài danh sách",
-          "Có <b>1148 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
+          "Có <b>1149 bài</b> đã được chia sẻ sang trang cá nhân nhưng không xuất hiện trong danh sách 297 bài đã thấy trên Page (chụp ở thời điểm khác nhau).",
           0
         ]
       ]
@@ -235,7 +235,7 @@
         "hck_videos_new_latest_run": 9,
         "hck_videos_latest_run_date": "2026-12-14",
         "hck_videos_latest_group_msg": 1554,
-        "hck_posts_baseline_urls": 624,
+        "hck_posts_baseline_urls": 641,
         "hck_videos_baseline_urls": 374,
         "pending": 0,
         "done": 9,
@@ -270,10 +270,10 @@
           0
         ],
         [
-          "Baseline HCK: 624 đường link bài + 374 đường link video",
+          "Baseline HCK: 641 đường link bài + 374 đường link video",
           0,
           "",
-          "Danh sách baseline để đối chiếu HCK gồm <b>624 đường link bài đăng</b> và <b>374 đường link video</b>.",
+          "Danh sách baseline để đối chiếu HCK gồm <b>641 đường link bài đăng</b> và <b>374 đường link video</b>.",
           0
         ]
       ]
